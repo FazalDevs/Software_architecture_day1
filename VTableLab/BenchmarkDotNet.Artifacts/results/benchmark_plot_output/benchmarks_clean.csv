@@ -1,0 +1,6 @@
+Benchmark,Mean_ns
+DirectNonVirtualCall,261.1
+VirtualCall_PredictableType,261.0
+VirtualCall_SealedOverride,260.6
+VirtualCall_RandomTypes,15052.7
+VirtualCall_ReflectionCreate,22866.0
